@@ -1,1 +1,1 @@
-s
+![ыыы](https://github.com/Vladislav-111/Vladislav-111/issues/3#issue-830882547)
