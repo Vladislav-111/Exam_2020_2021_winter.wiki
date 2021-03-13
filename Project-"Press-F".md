@@ -14,7 +14,7 @@
 ## Репозиторий
 [Диаграмма структуры репозитория](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Репозиторий)
 
-
+[Диаграмма USECASE](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Диаграмма-USECASE)
 ## Результат
 ### 1 неделя
 Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Project-%22Press-F%22)
