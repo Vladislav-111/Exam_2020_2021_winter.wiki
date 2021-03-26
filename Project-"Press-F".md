@@ -20,5 +20,7 @@
 Полетаев Влад - wiki-страница (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Project-%22Press-F%22)
 
 Трошин Станислав - git репозиторий (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Репозиторий)
+### 2 неделя
+Трошин Станислав - диаграмма USE-CASE (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Диаграмма-USECASE)
 ## Автор wiki
 [Полетаев Владислав Валерьевич](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Полетаев-Владислав).
