@@ -22,5 +22,7 @@
 Трошин Станислав - git репозиторий (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Репозиторий)
 ### 2 неделя
 Трошин Станислав - диаграмма USE-CASE (https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Диаграмма-USECASE)
+
+Полетаев Владислав - ER-диаграмма(https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/ER-Diagram)
 ## Автор wiki
 [Полетаев Владислав Валерьевич](https://github.com/Vladislav-111/Exam_2020_2021_winter/wiki/Полетаев-Владислав).
