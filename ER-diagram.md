@@ -1,1 +1,1 @@
-![](file:///C:/Users/%D0%9F%D0%BE%D0%BB%D1%8C%D0%B7%D0%BE%D0%B2%D0%B0%D1%82%D0%B5%D0%BB%D1%8C/Desktop/er-model.png)
+![](https://sun9-61.userapi.com/impg/CQcgUZE2NmSq1S_7TqI-zCmZsdc8Udt1QCk7zA/1LfU6PHTaIM.jpg?size=706x567&quality=96&sign=de755e52b4eac455b18a9db92a889005&type=album)
