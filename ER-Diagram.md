@@ -1,1 +1,1 @@
-![](https://sun9-61.userapi.com/impg/CQcgUZE2NmSq1S_7TqI-zCmZsdc8Udt1QCk7zA/1LfU6PHTaIM.jpg?size=706x567&quality=96&sign=de755e52b4eac455b18a9db92a889005&type=album)
+![](https://sun9-21.userapi.com/impg/BKpREpl-eZLoMCh2WlJLWKdMC4NwM0DAlVcq6g/2KS8wjv9a_k.jpg?size=729x638&quality=96&sign=08e38f8510d3d5ebbe1cb1dcd54f1e56&type=album)
